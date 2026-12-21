@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for ReviewCard.
+ * Unimplemented placeholder component for ReviewCard.
  */
 export default function ReviewCard() {
   return (

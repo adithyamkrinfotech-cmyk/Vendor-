@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for orderStore.
- */
-export default {};
+﻿// Unimplemented placeholder for orderStore.
+

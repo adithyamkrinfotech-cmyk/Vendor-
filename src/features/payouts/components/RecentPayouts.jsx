@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for RecentPayouts.
+ * Unimplemented placeholder component for RecentPayouts.
  */
 export default function RecentPayouts() {
   return (

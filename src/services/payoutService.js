@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for payoutService.
- */
-export default {};
+﻿// Unimplemented placeholder for payoutService.
+

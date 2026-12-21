@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for MainTabNavigator.
+ * Unimplemented placeholder component for MainTabNavigator.
  */
 export default function MainTabNavigator() {
   return (

@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for menuService.
- */
-export default {};
+﻿// Unimplemented placeholder for menuService.
+

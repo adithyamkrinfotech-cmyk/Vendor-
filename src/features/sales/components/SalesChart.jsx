@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for SalesChart.
+ * Unimplemented placeholder component for SalesChart.
  */
 export default function SalesChart() {
   return (

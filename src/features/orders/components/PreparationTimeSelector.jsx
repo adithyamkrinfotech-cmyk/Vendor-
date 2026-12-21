@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for PreparationTimeSelector.
+ * Unimplemented placeholder component for PreparationTimeSelector.
  */
 export default function PreparationTimeSelector() {
   return (

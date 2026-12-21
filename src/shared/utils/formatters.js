@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for formatters.
- */
-export default {};
+﻿// Unimplemented placeholder for formatting utilities.
+

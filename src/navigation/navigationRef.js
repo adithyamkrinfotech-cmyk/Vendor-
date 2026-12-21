@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for navigationRef.
- */
-export default {};
+﻿// Unimplemented placeholder for navigationRef.
+

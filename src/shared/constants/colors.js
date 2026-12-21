@@ -1,4 +1,27 @@
-﻿/**
- * Unimplemented placeholder for colors.
- */
-export default {};
+export const colors = {
+  peachBg: '#FDEEE6',
+  cardBg: '#FFFFFF',
+  primary: '#FF5A3C',
+  primaryPressed: '#E64B2F',
+  textPrimary: '#28282B',
+  textSecondary: '#6E7175',
+  textMuted: '#777777',
+  border: '#E5E5E5',
+  error: '#D9534F',
+  errorBg: '#FDECEC',
+  disabledBg: '#EEEEEE',
+  disabledText: '#C5C5C5',
+  infoBg: '#F1F5FB',
+  uploadBg: '#FFF4EE',
+  uploadBorder: '#F2A391',
+  successBg: '#D4F5E2',
+  successText: '#1E8E54',
+  rejectedBg: '#FADBD8',
+  rejectedText: '#C0392B',
+  pendingBg: '#FDEBD0',
+  pendingText: '#B9770E',
+  stepInactive: '#D0D0D4',
+  backdrop: 'rgba(0, 0, 0, 0.45)',
+  successRing: '#FAD4CD',
+  white: '#FFFFFF',
+};

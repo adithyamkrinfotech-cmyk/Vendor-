@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for ItemForm.
+ * Unimplemented placeholder component for ItemForm.
  */
 export default function ItemForm() {
   return (

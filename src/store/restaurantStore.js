@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for restaurantStore.
- */
-export default {};
+﻿// Unimplemented placeholder for restaurantStore.
+

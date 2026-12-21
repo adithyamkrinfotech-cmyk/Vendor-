@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for orderService.
- */
-export default {};
+﻿// Unimplemented placeholder for orderService.
+

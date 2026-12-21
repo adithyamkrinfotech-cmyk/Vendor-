@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for WorkingHoursRow.
+ * Unimplemented placeholder component for WorkingHoursRow.
  */
 export default function WorkingHoursRow() {
   return (

@@ -1,8 +1,7 @@
-﻿import React from 'react';
-import { View, Text } from 'react-native';
+﻿import { Text, View } from 'react-native';
 
 /**
- * Unimplemented placeholder for SalesPeriodFilter.
+ * Unimplemented placeholder component for SalesPeriodFilter.
  */
 export default function SalesPeriodFilter() {
   return (

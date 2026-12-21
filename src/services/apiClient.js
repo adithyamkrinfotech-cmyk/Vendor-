@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for apiClient.
- */
-export default {};
+﻿// Unimplemented placeholder for apiClient.
+

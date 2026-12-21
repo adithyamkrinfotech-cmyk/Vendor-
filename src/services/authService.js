@@ -1,4 +1,2 @@
-﻿/**
- * Unimplemented placeholder for authService.
- */
-export default {};
+﻿// Unimplemented placeholder for authService.
+

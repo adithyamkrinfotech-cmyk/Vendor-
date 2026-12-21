@@ -1,4 +1,3 @@
-﻿/**
- * Unimplemented placeholder for index.
- */
-export default {};
+﻿// Unimplemented placeholder for theme configuration.
+export const theme = {};
+
