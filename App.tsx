@@ -1,45 +1,27 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
-
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
+import { useState } from 'react';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import AuthNavigator from './src/navigation/AuthNavigator';
+import SetupNavigator from './src/navigation/SetupNavigator';
+import { routeNames } from './src/shared/constants/routeNames';
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
+  const [flow, setFlow] = useState('auth');
 
   return (
     <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
+      {flow === 'auth' ? (
+        <AuthNavigator
+          initialRoute={routeNames.WELCOME}
+          onStartRegistration={() => setFlow('setup')}
+        />
+      ) : (
+        <SetupNavigator
+          onExitToAuth={() => setFlow('auth')}
+          onFinishSetup={() => setFlow('auth')}
+        />
+      )}
     </SafeAreaProvider>
   );
 }
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
 
 export default App;
